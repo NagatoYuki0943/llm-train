@@ -1,0 +1,17 @@
+{
+    "pokemon-blip-captions-en-zh": {
+        "file_name": "pokemon-blip-captions-en-zh/data.json",
+        "formatting": "sharegpt",
+        "columns": {
+            "messages": "messages",
+            "images": "images"
+        },
+        "tags": {
+            "role_tag": "role",
+            "content_tag": "content",
+            "user_tag": "user",
+            "assistant_tag": "assistant",
+            "system_tag": "system"
+        }
+    }
+}

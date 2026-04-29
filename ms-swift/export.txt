@@ -1,0 +1,2 @@
+swift export --adapters xx/checkpoint-xxx --merge_lora true
+# 保存到 xx/checkpoint-xxx-merged 文件夹
